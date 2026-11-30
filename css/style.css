@@ -689,3 +689,16 @@ main p:not([class]),main li p,.lead,.pitch,.bio,.body,.new-firm,.svc-hint,.fact-
   .op-bud-scale input[type=range]::-webkit-slider-runnable-track{height:30px}
 }
 .page-head:has(.op-fb){overflow:visible;position:relative;z-index:3}
+
+/* WATCH PAGES (media/<slug>/): one film per page, built by tools/build-watch.js */
+.watch{padding-block:clamp(32px,5vw,72px)}
+.watch-grid{display:grid;grid-template-columns:minmax(0,24rem) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.watch .vid-frame{margin:0}
+.watch-text h1{font-size:clamp(2rem,4vw,3.25rem);line-height:1.05;letter-spacing:-.02em;margin:12px 0 16px;max-width:20ch}
+.watch-text .eyebrow a{text-decoration:none}
+.watch-text .vid-price{font-size:1.25rem;margin:10px 0 0}
+.watch-text>p:not([class]){max-width:38rem;margin:20px 0 0;font-size:1.125rem;line-height:1.5}
+.watch-text .cap{margin:16px 0 0;color:var(--body-2)}
+.watch-text .actions{margin-top:28px}
+.vid h4 a{color:inherit;text-decoration:none}.vid h4 a:hover{text-decoration:underline}
+@media (max-width:760px){.watch-grid{grid-template-columns:1fr}.watch .vid{max-width:24rem;width:100%;margin-inline:auto}}

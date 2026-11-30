@@ -2,157 +2,223 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://spdarealty.com/</loc>
-    <lastmod>2026-11-13</lastmod>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/cheval-south-bay.jpg</video:thumbnail_loc>
-      <video:title>Cheval South Bay: 193 new homes in Dubai South</video:title>
-      <video:description>Cheval South Bay by Dubai South and Cheval Collection: 98 serviced hotel apartments and 95 branded residences in South Bay, Dubai South, 3 km from Al Maktoum International Airport, opening 2030. Prices on request. South Bay community imagery, illustrative.</video:description>
-      <video:content_loc>https://spdarealty.com/media/cheval-south-bay.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-11-28</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/serenia-district.jpg</video:thumbnail_loc>
-      <video:title>Serenia District phase 2: two new towers in Jumeirah Islands</video:title>
-      <video:description>Serenia District phase 2 by Palma Development in Jumeirah Islands, Dubai: East Residence 2 and 3, 1 to 4 bedroom apartments, next to JLT and 1.3 km from Dubai Marina Mall. Prices on request. Phase 1 imagery, illustrative.</video:description>
-      <video:content_loc>https://spdarealty.com/media/serenia-district.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-11-27</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/solaya.jpg</video:thumbnail_loc>
-      <video:title>Solaya: new beachfront launch in Jumeirah 1</video:title>
-      <video:description>Solaya new phase by Meraas and BGRE at La Mer, Jumeirah 1, Dubai: 234 residences by Foster + Partners, 2 to 5 bedrooms, duplexes and a penthouse. Prices on request. Developer imagery, illustrative.</video:description>
-      <video:content_loc>https://spdarealty.com/media/solaya.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-11-27</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/maserati-island.jpg</video:thumbnail_loc>
-      <video:title>Maserati Island: the world's first Maserati island</video:title>
-      <video:description>Maserati Island by SAMANA Collecta on Spain Island, The World Islands, Dubai: location, amenities, developer starting prices from AED 1.5M and the 10/40/50 payment plan. Developer imagery, illustrative.</video:description>
-      <video:content_loc>https://spdarealty.com/media/maserati-island.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-11-26</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/canopies-homes.jpg</video:thumbnail_loc>
-      <video:title>The Canopies Sanctuary: which one would you choose?</video:title>
-      <video:description>The Canopies Sanctuary at Yas Point, Yas Island by Aldar: location, amenities and home types from studio to 3-bedroom. Unit sizes not yet confirmed. Developer imagery, artist's impressions.</video:description>
-      <video:content_loc>https://spdarealty.com/media/canopies-homes.mp4</video:content_loc>
-      <video:duration>60</video:duration>
-      <video:publication_date>2026-11-22</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/canopies-life.jpg</video:thumbnail_loc>
-      <video:title>The Canopies Sanctuary: meet your new neighbours</video:title>
-      <video:description>The Canopies Sanctuary at Yas Point, Yas Island by Aldar: amenities including podium garden, canopy lounge and kids' pool. Developer imagery, artist's impressions.</video:description>
-      <video:content_loc>https://spdarealty.com/media/canopies-life.mp4</video:content_loc>
-      <video:duration>34</video:duration>
-      <video:publication_date>2026-11-21</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/canopies.jpg</video:thumbnail_loc>
-      <video:title>The Canopies Sanctuary, Yas Point: launching very soon</video:title>
-      <video:description>The Canopies Sanctuary at Yas Point, Yas Island by Aldar: 388 homes from studios to 3-bedrooms. Developer imagery, artist's impressions.</video:description>
-      <video:content_loc>https://spdarealty.com/media/canopies.mp4</video:content_loc>
-      <video:duration>52</video:duration>
-      <video:publication_date>2026-11-20</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/palm-springs-layouts.jpg</video:thumbnail_loc>
-      <video:title>Palm Springs: what the homes look like inside</video:title>
-      <video:description>Palm Springs by Nakheel: the five home layouts with unit areas and starting prices. Developer imagery, plans indicative.</video:description>
-      <video:content_loc>https://spdarealty.com/media/palm-springs-layouts.mp4</video:content_loc>
-      <video:duration>54</video:duration>
-      <video:publication_date>2026-11-19</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/palm-springs-location.jpg</video:thumbnail_loc>
-      <video:title>Palm Springs: is it too far south?</video:title>
-      <video:description>Palm Springs by Nakheel: drive times as stated by Nakheel, connections and the airport expansion. Developer imagery.</video:description>
-      <video:content_loc>https://spdarealty.com/media/palm-springs-location.mp4</video:content_loc>
-      <video:duration>67</video:duration>
-      <video:publication_date>2026-11-15</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/palm-springs.jpg</video:thumbnail_loc>
-      <video:title>Palm Springs by Nakheel</video:title>
-      <video:description>Off-plan community by Nakheel in Dubai: what is in it and what it costs. Developer imagery.</video:description>
-      <video:content_loc>https://spdarealty.com/media/palm-springs.mp4</video:content_loc>
-      <video:duration>65</video:duration>
-      <video:publication_date>2026-11-12</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/terra-woods.jpg</video:thumbnail_loc>
-      <video:title>EX Terra Woods, Expo Living</video:title>
-      <video:description>Off-plan 1, 2 and 3 bedroom homes by Emaar in Expo Living, Dubai. Developer imagery.</video:description>
-      <video:content_loc>https://spdarealty.com/media/terra-woods.mp4</video:content_loc>
-      <video:duration>39</video:duration>
-      <video:publication_date>2026-11-07</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/golden-visa.jpg</video:thumbnail_loc>
-      <video:title>Golden Visa through property</video:title>
-      <video:description>How property worth AED 2 million or more can lead to a 10-year UAE Golden Visa.</video:description>
-      <video:content_loc>https://spdarealty.com/media/golden-visa.mp4</video:content_loc>
-      <video:duration>42</video:duration>
-      <video:publication_date>2026-11-06</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/cove-ii-2br.jpg</video:thumbnail_loc>
-      <video:title>Cove II, Building 9</video:title>
-      <video:description>Two-bedroom apartment for rent in Cove II, Dubai Creek Harbour.</video:description>
-      <video:content_loc>https://spdarealty.com/media/cove-ii-2br.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-11-04</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/ebh-s401-view.jpg</video:thumbnail_loc>
-      <video:title>Ellington Beach House, S-401: the view</video:title>
-      <video:description>The sea and skyline view from a three-bedroom, 2,045 sq ft apartment for sale at Ellington Beach House, Palm Jumeirah.</video:description>
-      <video:content_loc>https://spdarealty.com/media/ebh-s401-view.mp4</video:content_loc>
-      <video:duration>21</video:duration>
-      <video:publication_date>2026-11-15</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/ebh-s401-cinematic.jpg</video:thumbnail_loc>
-      <video:title>Ellington Beach House, S-401: the full tour</video:title>
-      <video:description>Full tour of a three-bedroom, 2,045 sq ft apartment for sale at Ellington Beach House, Palm Jumeirah.</video:description>
-      <video:content_loc>https://spdarealty.com/media/ebh-s401-cinematic.mp4</video:content_loc>
-      <video:duration>60</video:duration>
-      <video:publication_date>2026-11-15</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://spdarealty.com/media/ebh-s401.jpg</video:thumbnail_loc>
-      <video:title>Ellington Beach House, S-401</video:title>
-      <video:description>Three-bedroom apartment for sale at Ellington Beach House, Palm Jumeirah.</video:description>
-      <video:content_loc>https://spdarealty.com/media/ebh-s401.mp4</video:content_loc>
-      <video:duration>32</video:duration>
-      <video:publication_date>2026-10-29</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
+    <lastmod>2026-11-30</lastmod>
   </url>
-  <url><loc>https://spdarealty.com/media/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://spdarealty.com/media/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://spdarealty.com/services/residential-sales/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://spdarealty.com/services/residential-leasing/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://spdarealty.com/services/off-plan-sales/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://spdarealty.com/off-plan/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://spdarealty.com/services/commercial/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://spdarealty.com/services/golden-visa-support/</loc><lastmod>2026-11-13</lastmod></url>
+  <!-- WATCH PAGES: built by tools/build-watch.js -->
+  <url>
+    <loc>https://spdarealty.com/media/cheval-south-bay/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/cheval-south-bay.jpg</video:thumbnail_loc>
+      <video:title>Cheval South Bay: 193 new homes in Dubai South</video:title>
+      <video:description>Cheval South Bay by Dubai South and Cheval Collection: 98 serviced hotel apartments and 95 branded residences in South Bay, Dubai South, 3 km from Al Maktoum International Airport, opening 2030. Prices on request. South Bay community imagery, illustrative.</video:description>
+      <video:content_loc>https://spdarealty.com/media/cheval-south-bay.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-11-28T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/serenia-district/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/serenia-district.jpg</video:thumbnail_loc>
+      <video:title>Serenia District: two new towers in Jumeirah Islands</video:title>
+      <video:description>Serenia District phase 2 by Palma Development in Jumeirah Islands, Dubai: East Residence 2 and 3, 1 to 4 bedroom apartments, next to JLT and 1.3 km from Dubai Marina Mall. Prices on request. Phase 1 imagery, illustrative.</video:description>
+      <video:content_loc>https://spdarealty.com/media/serenia-district.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-11-27T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/solaya/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/solaya.jpg</video:thumbnail_loc>
+      <video:title>Solaya: new beachfront launch in Jumeirah 1</video:title>
+      <video:description>Solaya new phase by Meraas and BGRE at La Mer, Jumeirah 1, Dubai: 234 residences by Foster + Partners, 2 to 5 bedrooms, duplexes and a penthouse. Prices on request. Developer imagery, illustrative.</video:description>
+      <video:content_loc>https://spdarealty.com/media/solaya.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-11-27T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/maserati-island/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/maserati-island.jpg</video:thumbnail_loc>
+      <video:title>Maserati Island by SAMANA Collecta</video:title>
+      <video:description>Maserati Island by SAMANA Collecta on Spain Island, The World Islands, Dubai: location, amenities, developer starting prices from AED 1.5M and the 10/40/50 payment plan. Developer imagery, illustrative.</video:description>
+      <video:content_loc>https://spdarealty.com/media/maserati-island.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-11-26T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/canopies-homes/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/canopies-homes.jpg</video:thumbnail_loc>
+      <video:title>The Canopies Sanctuary: which one would you choose?</video:title>
+      <video:description>The Canopies Sanctuary at Yas Point, Yas Island by Aldar: location, amenities and home types from studio to 3-bedroom. Unit sizes not yet confirmed. Developer imagery, artist's impressions.</video:description>
+      <video:content_loc>https://spdarealty.com/media/canopies-homes.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-11-22T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/canopies-life/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/canopies-life.jpg</video:thumbnail_loc>
+      <video:title>The Canopies Sanctuary: meet your new neighbours</video:title>
+      <video:description>The Canopies Sanctuary at Yas Point, Yas Island by Aldar: podium garden, canopy lounge, kids' pool and splash pad, outdoor exercise area and co-working lounge. Developer imagery, artist's impressions.</video:description>
+      <video:content_loc>https://spdarealty.com/media/canopies-life.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+      <video:publication_date>2026-11-21T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/canopies/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/canopies.jpg</video:thumbnail_loc>
+      <video:title>The Canopies Sanctuary, Yas Point: launching very soon</video:title>
+      <video:description>The Canopies Sanctuary at Yas Point, Yas Island by Aldar: 388 homes from studios to 3-bedrooms, waterfront promenade and connections. Developer imagery, artist's impressions.</video:description>
+      <video:content_loc>https://spdarealty.com/media/canopies.mp4</video:content_loc>
+      <video:duration>52</video:duration>
+      <video:publication_date>2026-11-20T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/palm-springs-layouts/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/palm-springs-layouts.jpg</video:thumbnail_loc>
+      <video:title>Palm Springs: what the homes look like inside</video:title>
+      <video:description>Palm Springs by Nakheel: the five home layouts with unit areas and starting prices. Developer imagery, plans indicative.</video:description>
+      <video:content_loc>https://spdarealty.com/media/palm-springs-layouts.mp4</video:content_loc>
+      <video:duration>54</video:duration>
+      <video:publication_date>2026-11-19T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/palm-springs-location/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/palm-springs-location.jpg</video:thumbnail_loc>
+      <video:title>Palm Springs: is it too far south?</video:title>
+      <video:description>Palm Springs by Nakheel: drive times as stated by Nakheel, connections and the airport expansion. Developer imagery.</video:description>
+      <video:content_loc>https://spdarealty.com/media/palm-springs-location.mp4</video:content_loc>
+      <video:duration>67</video:duration>
+      <video:publication_date>2026-11-15T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/palm-springs/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/palm-springs.jpg</video:thumbnail_loc>
+      <video:title>Palm Springs by Nakheel</video:title>
+      <video:description>Off-plan community by Nakheel in Dubai: what is in it and what it costs. Developer imagery.</video:description>
+      <video:content_loc>https://spdarealty.com/media/palm-springs.mp4</video:content_loc>
+      <video:duration>65</video:duration>
+      <video:publication_date>2026-11-12T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/terra-woods/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/terra-woods.jpg</video:thumbnail_loc>
+      <video:title>EX Terra Woods, Expo Living</video:title>
+      <video:description>Off-plan 1, 2 and 3 bedroom homes by Emaar in Expo Living, Dubai. Developer imagery.</video:description>
+      <video:content_loc>https://spdarealty.com/media/terra-woods.mp4</video:content_loc>
+      <video:duration>39</video:duration>
+      <video:publication_date>2026-11-07T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/golden-visa/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/golden-visa.jpg</video:thumbnail_loc>
+      <video:title>Golden Visa through property</video:title>
+      <video:description>How property worth AED 2 million or more can lead to a 10-year UAE Golden Visa.</video:description>
+      <video:content_loc>https://spdarealty.com/media/golden-visa.mp4</video:content_loc>
+      <video:duration>42</video:duration>
+      <video:publication_date>2026-11-06T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/cove-ii-2br/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/cove-ii-2br.jpg</video:thumbnail_loc>
+      <video:title>Cove II, Building 9</video:title>
+      <video:description>Two-bedroom apartment for rent in Cove II, Dubai Creek Harbour.</video:description>
+      <video:content_loc>https://spdarealty.com/media/cove-ii-2br.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-11-04T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/ebh-s401-view/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/ebh-s401-view.jpg</video:thumbnail_loc>
+      <video:title>Ellington Beach House, S-401: the view</video:title>
+      <video:description>The sea and skyline view from a three-bedroom, 2,045 sq ft apartment for sale at Ellington Beach House, Palm Jumeirah.</video:description>
+      <video:content_loc>https://spdarealty.com/media/ebh-s401-view.mp4</video:content_loc>
+      <video:duration>21</video:duration>
+      <video:publication_date>2026-11-15T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/ebh-s401-tour/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/ebh-s401-cinematic.jpg</video:thumbnail_loc>
+      <video:title>Ellington Beach House, S-401: the full tour</video:title>
+      <video:description>Full tour of a three-bedroom, 2,045 sq ft apartment for sale at Ellington Beach House, Palm Jumeirah.</video:description>
+      <video:content_loc>https://spdarealty.com/media/ebh-s401-cinematic.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-11-15T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://spdarealty.com/media/ebh-s401/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/ebh-s401.jpg</video:thumbnail_loc>
+      <video:title>Ellington Beach House, S-401</video:title>
+      <video:description>Three-bedroom apartment for sale at Ellington Beach House, Palm Jumeirah.</video:description>
+      <video:content_loc>https://spdarealty.com/media/ebh-s401.mp4</video:content_loc>
+      <video:duration>32</video:duration>
+      <video:publication_date>2026-10-29T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <!-- /WATCH PAGES -->
 </urlset>

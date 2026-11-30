@@ -1,0 +1,117 @@
+{
+ "_note": "One entry per film, newest first. uploadDate is the day it went live (Dubai time). After editing, run: node tools/build-watch.js",
+ "videos": [
+  {
+   "slug": "cheval-south-bay",
+   "file": "cheval-south-bay",
+   "description": "Cheval South Bay by Dubai South and Cheval Collection: 98 serviced hotel apartments and 95 branded residences in South Bay, Dubai South, 3 km from Al Maktoum International Airport, opening 2030. Prices on request. South Bay community imagery, illustrative.",
+   "uploadDate": "2026-11-28",
+   "duration": "PT30S"
+  },
+  {
+   "slug": "serenia-district",
+   "file": "serenia-district",
+   "description": "Serenia District phase 2 by Palma Development in Jumeirah Islands, Dubai: East Residence 2 and 3, 1 to 4 bedroom apartments, next to JLT and 1.3 km from Dubai Marina Mall. Prices on request. Phase 1 imagery, illustrative.",
+   "uploadDate": "2026-11-27",
+   "duration": "PT30S"
+  },
+  {
+   "slug": "solaya",
+   "file": "solaya",
+   "description": "Solaya new phase by Meraas and BGRE at La Mer, Jumeirah 1, Dubai: 234 residences by Foster + Partners, 2 to 5 bedrooms, duplexes and a penthouse. Prices on request. Developer imagery, illustrative.",
+   "uploadDate": "2026-11-27",
+   "duration": "PT30S"
+  },
+  {
+   "slug": "maserati-island",
+   "file": "maserati-island",
+   "description": "Maserati Island by SAMANA Collecta on Spain Island, The World Islands, Dubai: location, amenities, developer starting prices from AED 1.5M and the 10/40/50 payment plan. Developer imagery, illustrative.",
+   "uploadDate": "2026-11-26",
+   "duration": "PT30S"
+  },
+  {
+   "slug": "canopies-homes",
+   "file": "canopies-homes",
+   "description": "The Canopies Sanctuary at Yas Point, Yas Island by Aldar: location, amenities and home types from studio to 3-bedroom. Unit sizes not yet confirmed. Developer imagery, artist's impressions.",
+   "uploadDate": "2026-11-22",
+   "duration": "PT1M"
+  },
+  {
+   "slug": "canopies-life",
+   "file": "canopies-life",
+   "description": "The Canopies Sanctuary at Yas Point, Yas Island by Aldar: podium garden, canopy lounge, kids' pool and splash pad, outdoor exercise area and co-working lounge. Developer imagery, artist's impressions.",
+   "uploadDate": "2026-11-21",
+   "duration": "PT34S"
+  },
+  {
+   "slug": "canopies",
+   "file": "canopies",
+   "description": "The Canopies Sanctuary at Yas Point, Yas Island by Aldar: 388 homes from studios to 3-bedrooms, waterfront promenade and connections. Developer imagery, artist's impressions.",
+   "uploadDate": "2026-11-20",
+   "duration": "PT52S"
+  },
+  {
+   "slug": "palm-springs-layouts",
+   "file": "palm-springs-layouts",
+   "description": "Palm Springs by Nakheel: the five home layouts with unit areas and starting prices. Developer imagery, plans indicative.",
+   "uploadDate": "2026-11-19",
+   "duration": "PT54S"
+  },
+  {
+   "slug": "palm-springs-location",
+   "file": "palm-springs-location",
+   "description": "Palm Springs by Nakheel: drive times as stated by Nakheel, connections and the airport expansion. Developer imagery.",
+   "uploadDate": "2026-11-15",
+   "duration": "PT1M7S"
+  },
+  {
+   "slug": "palm-springs",
+   "file": "palm-springs",
+   "description": "Off-plan community by Nakheel in Dubai: what is in it and what it costs. Developer imagery.",
+   "uploadDate": "2026-11-12",
+   "duration": "PT1M5S"
+  },
+  {
+   "slug": "terra-woods",
+   "file": "terra-woods",
+   "description": "Off-plan 1, 2 and 3 bedroom homes by Emaar in Expo Living, Dubai. Developer imagery.",
+   "uploadDate": "2026-11-07",
+   "duration": "PT39S"
+  },
+  {
+   "slug": "golden-visa",
+   "file": "golden-visa",
+   "description": "How property worth AED 2 million or more can lead to a 10-year UAE Golden Visa.",
+   "uploadDate": "2026-11-06",
+   "duration": "PT42S"
+  },
+  {
+   "slug": "cove-ii-2br",
+   "file": "cove-ii-2br",
+   "description": "Two-bedroom apartment for rent in Cove II, Dubai Creek Harbour.",
+   "uploadDate": "2026-11-04",
+   "duration": "PT30S"
+  },
+  {
+   "slug": "ebh-s401-view",
+   "file": "ebh-s401-view",
+   "description": "The sea and skyline view from a three-bedroom, 2,045 sq ft apartment for sale at Ellington Beach House, Palm Jumeirah.",
+   "uploadDate": "2026-11-15",
+   "duration": "PT21S"
+  },
+  {
+   "slug": "ebh-s401-tour",
+   "file": "ebh-s401-cinematic",
+   "description": "Full tour of a three-bedroom, 2,045 sq ft apartment for sale at Ellington Beach House, Palm Jumeirah.",
+   "uploadDate": "2026-11-15",
+   "duration": "PT1M"
+  },
+  {
+   "slug": "ebh-s401",
+   "file": "ebh-s401",
+   "description": "Three-bedroom apartment for sale at Ellington Beach House, Palm Jumeirah.",
+   "uploadDate": "2026-10-29",
+   "duration": "PT32S"
+  }
+ ]
+}
