@@ -21,6 +21,7 @@ const cssLinks = (media.match(/<link rel="stylesheet"[^>]*>\n?/g) || []).join(''
 const cards = {};
 for (const m of media.matchAll(/<article class="vid" id="v-([a-z0-9-]+)">([\s\S]*?)<\/article>/g)) {
   const b = m[2];
+  if (!b.includes('<video')) continue; // photo cards have no watch page
   const price = b.match(/<p class="vid-price">(.*?) <span>(.*?)<\/span>/);
   cards[m[1]] = {
     ig: (b.match(/data-ig="([^"]+)"/) || [])[1],
