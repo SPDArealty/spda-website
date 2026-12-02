@@ -702,3 +702,12 @@ main p:not([class]),main li p,.lead,.pitch,.bio,.body,.new-firm,.svc-hint,.fact-
 .watch-text .actions{margin-top:28px}
 .vid h4 a{color:inherit;text-decoration:none}.vid h4 a:hover{text-decoration:underline}
 @media (max-width:760px){.watch-grid{grid-template-columns:1fr}.watch .vid{max-width:24rem;width:100%;margin-inline:auto}}
+
+/* Media image posts: large view */
+.img-light figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px}
+.img-light img{max-width:min(92vw,720px);max-height:calc(100vh - 140px);width:auto;height:auto;object-fit:contain;box-shadow:0 20px 50px -20px rgba(0,0,0,.6)}
+.img-light figcaption .btn{border-color:var(--bone)}
+.img-frame img{transition:transform .3s ease}
+.img-frame:hover img{transform:scale(1.02)}
+.img-frame{overflow:hidden}
+.img-light::backdrop{background:rgba(19,19,19,.92)}
