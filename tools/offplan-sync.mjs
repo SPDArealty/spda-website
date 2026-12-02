@@ -114,7 +114,8 @@ async function main() {
   } while (++page <= pages);
 
   // List only projects still being sold, with a price and a handover date still ahead.
-  const listed = all.filter((p) => p.price && p.ho && p.ho >= today && !["COMPLETED", "SOLD_OUT"].includes(p.stage));
+  // "hide": true in overrides.json drops a record, e.g. a second BlackDrive entry for the same project.
+  const listed = all.filter((p) => !p.hide && p.price && p.ho && p.ho >= today && !["COMPLETED", "SOLD_OUT"].includes(p.stage));
 
   let fetched = 0;
   for (const p of listed) {
@@ -135,7 +136,7 @@ async function main() {
       }
       fetched++;
     }
-    const { fixUnits, ...rest } = p;
+    const { fixUnits, hide, ...rest } = p;
     await writeFile(file, JSON.stringify({ ...rest, units: units || null, ...(fixUnits ? { fixed: true } : {}) }));
   }
 
