@@ -215,3 +215,29 @@
     run();
   })();
 })();
+
+/* ---------- Media: image posts open large on click (Enquire link kept inside the large view) ---------- */
+(function () {
+  var frames = document.querySelectorAll('a.img-frame');
+  if (!frames.length || typeof HTMLDialogElement === 'undefined') return; // without dialog support the link still goes to Contact
+  var box = document.createElement('dialog');
+  box.className = 'op-light img-light';
+  box.setAttribute('aria-label', 'Post, large view');
+  box.innerHTML = '<form method="dialog" class="op-dialog-x"><button aria-label="Close">&#x2715;</button></form>' +
+    '<figure><img alt=""><figcaption><a class="btn ink btn-sm">Enquire about this project</a></figcaption></figure>';
+  document.body.appendChild(box);
+  var big = box.querySelector('img'), cta = box.querySelector('figcaption a');
+  frames.forEach(function (a) {
+    a.style.cursor = 'zoom-in';
+    a.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      e.preventDefault();
+      var img = a.querySelector('img');
+      big.src = img.currentSrc || img.src; big.alt = img.alt;
+      cta.href = a.getAttribute('href');
+      box.showModal();
+    });
+  });
+  cta.addEventListener('click', function () { box.close(); });
+  box.addEventListener('click', function (e) { if (e.target === box || e.target.tagName === 'FIGURE') box.close(); });
+})();
