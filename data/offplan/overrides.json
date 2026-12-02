@@ -126,5 +126,11 @@
         "img": null
       }
     ]
+  },
+  "1169087": {
+    "_project": "Palm Springs by Nakheel (second BlackDrive record)",
+    "_checked": "2026-12-02",
+    "_why": "BlackDrive lists Palm Springs twice. bd-palm-springs-nakheel matches Nakheel's figures (5 Aliso/Rancho unit types AED 3.8M to 8.9M, est. completion Oct 2030); this newer record has no unit prices and a Dec 2030 handover. Hidden so the project shows once.",
+    "hide": true
   }
 }
