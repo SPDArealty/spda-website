@@ -132,5 +132,79 @@
     "_checked": "2026-12-02",
     "_why": "BlackDrive lists Palm Springs twice. bd-palm-springs-nakheel matches Nakheel's figures (5 Aliso/Rancho unit types AED 3.8M to 8.9M, est. completion Oct 2030); this newer record has no unit prices and a Dec 2030 handover. Hidden so the project shows once.",
     "hide": true
+  },
+  "1169106": {
+    "_project": "Shahrukhz Residences by Danube",
+    "_checked": "2026-12-07",
+    "_sources": [
+      "https://danubeproperties.com/portfolio/shahrukhz-residences/ (starting prices by type, penthouse sizes, Q4 2029, 30/70)",
+      "https://media.blackdrive.net/files/profile/upload/2026/10/09/a7e65c85-f972-4451-b9d8-3d1bb56009dd/Srk.pdf (Danube brochure: 10/10/5/5 then 70% on handover, December 2029)"
+    ],
+    "_why": "BlackDrive showed sizes 811 to 2,400 sq ft and 395 to 1,444 sq ft per layout with no prices, and stopped at 3 bedrooms. Danube publishes no apartment sizes (on request), so apartment sizes are left blank; penthouse sizes and all starting prices are Danube's.",
+    "src": "Danube Properties figures, 7 Dec 2026",
+    "price": 1650000,
+    "ho": "2029-12-01",
+    "beds": [
+      0,
+      5
+    ],
+    "size": null,
+    "plan": [
+      10,
+      20,
+      70,
+      0
+    ],
+    "units": [
+      {
+        "type": "Studio",
+        "beds": 0,
+        "sqft": null,
+        "price": 1650000,
+        "img": "https://media.blackdrive.net/files/profile/upload/2026/10/09/16d71825-596b-4708-810a-7f7eb505604c/image1"
+      },
+      {
+        "type": "1 Bedroom",
+        "beds": 1,
+        "sqft": null,
+        "price": 2300000,
+        "img": "https://media.blackdrive.net/files/profile/upload/2026/10/09/5083626c-191e-4635-bf5c-e0397db8fbcb/image1"
+      },
+      {
+        "type": "2 Bedrooms",
+        "beds": 2,
+        "sqft": null,
+        "price": 4950000,
+        "img": "https://media.blackdrive.net/files/profile/upload/2026/10/09/6d4ba340-dea5-4aa3-b1f2-61f70f7dfe4f/image1"
+      },
+      {
+        "type": "3 Bedrooms",
+        "beds": 3,
+        "sqft": null,
+        "price": 6500000,
+        "img": "https://media.blackdrive.net/files/profile/upload/2026/10/09/2f536340-1196-447c-b8d8-c48a51530dc1/image1"
+      },
+      {
+        "type": "4 Bedroom penthouse",
+        "beds": 4,
+        "sqft": 2594,
+        "price": 15000000,
+        "img": null
+      },
+      {
+        "type": "5 Bedroom penthouse",
+        "beds": 5,
+        "sqft": 3565,
+        "price": 22000000,
+        "img": null
+      },
+      {
+        "type": "5 Bedroom penthouse",
+        "beds": 5,
+        "sqft": 3607,
+        "price": null,
+        "img": null
+      }
+    ]
   }
 }
