@@ -13,8 +13,21 @@
   <url><loc>https://spdarealty.com/services/golden-visa-support/</loc><lastmod>2026-11-13</lastmod></url>
   <!-- WATCH PAGES: built by tools/build-watch.js -->
   <url>
+    <loc>https://spdarealty.com/media/blue-line/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://spdarealty.com/media/blue-line.jpg</video:thumbnail_loc>
+      <video:title>The Blue Line: 14 stations, 31 projects</video:title>
+      <video:description>Dubai Metro Blue Line, opening 9.9.2029: 30 km and 14 stations across east Dubai, linking the Green Line at Creek and the Red Line at Centrepoint. RTA facts on airport access, 1 million residents by 2040 and values near stations, with 31 projects pinned from Al Jaddaf to Academic City. Satellite imagery: modified Copernicus Sentinel data 2026.</video:description>
+      <video:content_loc>https://spdarealty.com/media/blue-line.mp4</video:content_loc>
+      <video:duration>78</video:duration>
+      <video:publication_date>2026-12-08T12:00:00+04:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://spdarealty.com/media/cheval-south-bay/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/cheval-south-bay.jpg</video:thumbnail_loc>
       <video:title>Cheval South Bay: 193 new homes in Dubai South</video:title>
@@ -27,7 +40,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/serenia-district/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/serenia-district.jpg</video:thumbnail_loc>
       <video:title>Serenia District: two new towers in Jumeirah Islands</video:title>
@@ -40,7 +53,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/solaya/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/solaya.jpg</video:thumbnail_loc>
       <video:title>Solaya: new beachfront launch in Jumeirah 1</video:title>
@@ -53,7 +66,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/maserati-island/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/maserati-island.jpg</video:thumbnail_loc>
       <video:title>Maserati Island by SAMANA Collecta</video:title>
@@ -66,7 +79,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/canopies-homes/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/canopies-homes.jpg</video:thumbnail_loc>
       <video:title>The Canopies Sanctuary: which one would you choose?</video:title>
@@ -79,7 +92,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/canopies-life/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/canopies-life.jpg</video:thumbnail_loc>
       <video:title>The Canopies Sanctuary: meet your new neighbours</video:title>
@@ -92,7 +105,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/canopies/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/canopies.jpg</video:thumbnail_loc>
       <video:title>The Canopies Sanctuary, Yas Point: launching very soon</video:title>
@@ -105,7 +118,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/palm-springs-layouts/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/palm-springs-layouts.jpg</video:thumbnail_loc>
       <video:title>Palm Springs: what the homes look like inside</video:title>
@@ -118,7 +131,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/palm-springs-location/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/palm-springs-location.jpg</video:thumbnail_loc>
       <video:title>Palm Springs: is it too far south?</video:title>
@@ -131,7 +144,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/palm-springs/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/palm-springs.jpg</video:thumbnail_loc>
       <video:title>Palm Springs by Nakheel</video:title>
@@ -144,7 +157,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/terra-woods/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/terra-woods.jpg</video:thumbnail_loc>
       <video:title>EX Terra Woods, Expo Living</video:title>
@@ -157,7 +170,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/golden-visa/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/golden-visa.jpg</video:thumbnail_loc>
       <video:title>Golden Visa through property</video:title>
@@ -170,7 +183,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/cove-ii-2br/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/cove-ii-2br.jpg</video:thumbnail_loc>
       <video:title>Cove II, Building 9</video:title>
@@ -183,7 +196,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/ebh-s401-view/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/ebh-s401-view.jpg</video:thumbnail_loc>
       <video:title>Ellington Beach House, S-401: the view</video:title>
@@ -196,7 +209,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/ebh-s401-tour/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/ebh-s401-cinematic.jpg</video:thumbnail_loc>
       <video:title>Ellington Beach House, S-401: the full tour</video:title>
@@ -209,7 +222,7 @@
   </url>
   <url>
     <loc>https://spdarealty.com/media/ebh-s401/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://spdarealty.com/media/ebh-s401.jpg</video:thumbnail_loc>
       <video:title>Ellington Beach House, S-401</video:title>
