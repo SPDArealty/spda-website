@@ -2,6 +2,13 @@
  "_note": "One entry per film, newest first. uploadDate is the day it went live (Dubai time). After editing, run: node tools/build-watch.js",
  "videos": [
   {
+   "slug": "blue-line",
+   "file": "blue-line",
+   "description": "Dubai Metro Blue Line, opening 9.9.2029: 30 km and 14 stations across east Dubai, linking the Green Line at Creek and the Red Line at Centrepoint. RTA facts on airport access, 1 million residents by 2040 and values near stations, with 31 projects pinned from Al Jaddaf to Academic City. Satellite imagery: modified Copernicus Sentinel data 2026.",
+   "uploadDate": "2026-12-08",
+   "duration": "PT1M18S"
+  },
+  {
    "slug": "cheval-south-bay",
    "file": "cheval-south-bay",
    "description": "Cheval South Bay by Dubai South and Cheval Collection: 98 serviced hotel apartments and 95 branded residences in South Bay, Dubai South, 3 km from Al Maktoum International Airport, opening 2030. Prices on request. South Bay community imagery, illustrative.",
