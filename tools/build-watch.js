@@ -9,6 +9,19 @@ const media = fs.readFileSync('media/index.html', 'utf8');
 const { videos } = JSON.parse(fs.readFileSync('data/videos.json', 'utf8'));
 const esc = s => s.replace(/&(?!amp;|#?\w+;)/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const plain = s => s.replace(/&amp;/g, '&');
+// Search results cut a meta description at about 155 characters, so the meta and og descriptions use
+// the first whole sentences that fit (or whole words, if the first sentence is longer). The page text,
+// the video schema and the video sitemap keep the full description.
+const short = (s, max = 155) => {
+  if (s.length <= max) return s;
+  // Longest opening run of whole sentences that fits. A sentence ends at . ! or ? followed by a space,
+  // so figures such as 9.9.2029 or AED 1.5M are not split.
+  let end = -1;
+  for (const m of s.matchAll(/[.!?](?=\s)/g)) { if (m.index + 1 <= max) end = m.index + 1; else break; }
+  if (end > 60) return s.slice(0, end);
+  const cut = s.slice(0, max - 1);
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:\s]+$/, '') + '…';
+};
 // Dates are stored as days; Google wants a full date-time with a time zone. Dubai is UTC+4 all year.
 const isoDate = d => (d.includes('T') ? d : d + 'T12:00:00+04:00');
 const seconds = d => { const m = d.match(/PT(?:(\d+)M)?(?:(\d+)S)?/); return (+m[1] || 0) * 60 + (+m[2] || 0); };
@@ -67,7 +80,7 @@ for (const v of videos) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- Built by tools/build-watch.js from data/videos.json and the card in media/index.html. Edit those, then re-run it. -->
 <title>${esc(ttl)}</title>
-<meta name="description" content="${esc(v.description)}">
+<meta name="description" content="${esc(short(v.description))}">
 <link rel="canonical" href="${url}">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -77,7 +90,7 @@ for (const v of videos) {
 <meta property="og:site_name" content="SPDA Real Estate">
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(ttl)}">
-<meta property="og:description" content="${esc(v.description)}">
+<meta property="og:description" content="${esc(short(v.description))}">
 <meta property="og:image" content="${ogImg}">
 <meta property="og:image:type" content="image/jpeg">${hasShare ? '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">' : ''}
 <meta property="og:image:alt" content="${esc(plain(c.title))}, a film by SPDA Real Estate">
