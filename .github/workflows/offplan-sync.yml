@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "15 1 * * *"   # 05:15 Dubai time
   workflow_dispatch:
+    inputs:
+      accept:
+        description: "Publish even if the safety checks stop the run (only after checking the figures)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -27,6 +32,7 @@ jobs:
         env:
           BLACKDRIVE_API_KEY: ${{ secrets.BLACKDRIVE_API_KEY }}
           PLAN_LIMIT: "1000"
+          SYNC_ACCEPT: ${{ inputs.accept || false }}
         run: |
           if [ -z "$BLACKDRIVE_API_KEY" ]; then echo "BLACKDRIVE_API_KEY secret is not set"; exit 1; fi
           node tools/offplan-sync.mjs --plans
@@ -37,4 +43,5 @@ jobs:
           git add data/offplan
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Off-plan data: daily sync $(date -u +%F)"
+          git pull --rebase origin main   # the site may have changed while the data was being pulled
           git push

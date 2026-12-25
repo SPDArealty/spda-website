@@ -6,7 +6,12 @@
 //
 // The API key is read from the BLACKDRIVE_API_KEY environment variable
 // (a GitHub Actions secret). It is never written to any file.
-// Plan allowance: 10,000 requests a month, 60 a minute.
+// Plan allowance: 100,000 requests a month, 60 a minute. A run uses 11 requests for the list
+// plus one per project whose record changed, so about 770 at most.
+//
+// If the pull looks incomplete or wrong (see check()), the run stops with an error before
+// anything is written and the site keeps the last good data. After checking the figures,
+// run the workflow by hand with "accept" ticked (SYNC_ACCEPT=true) to let a real change through.
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 
@@ -15,6 +20,10 @@ const OUT = new URL("../data/offplan/", import.meta.url);
 const KEY = process.env.BLACKDRIVE_API_KEY || "";
 const WITH_PLANS = process.argv.includes("--plans");
 const PLAN_LIMIT = Number(process.env.PLAN_LIMIT || 1000); // max floor-plan requests per run
+const ACCEPT = process.env.SYNC_ACCEPT === "true";
+const MAX_DROP = 0.2;         // stop if more than 20% of projects disappear since the last run
+const MAX_PRICE_MOVES = 0.3;  // stop if more than 30% of starting prices change at once
+const MAX_PLAN_FAILS = 10;    // floor-plan failures in a row before the run stops asking
 let requests = 0;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -94,50 +103,89 @@ async function loadOverrides() {
   }
 }
 
+// Compare a new pull with the data on the site. Returns the reasons not to publish it.
+function check(all, listed, expected, prev) {
+  const problems = [];
+  if (!listed.length) problems.push("no projects to list");
+  if (all.length < expected * 0.98) problems.push(`BlackDrive reports ${expected} projects but only ${all.length} arrived`);
+  if (!prev) return problems;
+  if (prev.total && all.length < prev.total * (1 - MAX_DROP)) problems.push(`projects received fell from ${prev.total} to ${all.length}`);
+  if (listed.length < prev.count * (1 - MAX_DROP)) problems.push(`listed projects fell from ${prev.count} to ${listed.length}`);
+  const was = new Map(prev.projects.map((p) => [p.id, p.price]));
+  const known = listed.filter((p) => was.has(p.id));
+  const moved = known.filter((p) => was.get(p.id) !== p.price);
+  if (moved.length > known.length * MAX_PRICE_MOVES) problems.push(`${moved.length} of ${known.length} starting prices changed at once`);
+  for (const p of moved) {
+    const ratio = p.price / was.get(p.id);
+    if (ratio > 1.5 || ratio < 0.67) console.warn(`Large price change, worth checking: ${p.name} (${p.id}) AED ${was.get(p.id)} to ${p.price}`);
+  }
+  return problems;
+}
+
 async function main() {
   const P = new URL("p/", OUT);
   await mkdir(P, { recursive: true });
   const today = new Date().toISOString().slice(0, 10);
 
   const fixes = await loadOverrides();
-  const all = [];
+  let prev = null;
+  try { prev = JSON.parse(await readFile(new URL("list.json", OUT))); } catch (e) { if (e.code !== "ENOENT") throw e; }
+  const byId = new Map(); // a record can repeat if BlackDrive updates it between two pages
   let page = 1, pages = 1, meta = null;
   do {
     const r = await get(`/projects?emirate=Dubai&sort=updated_desc&page=${page}&size=100`);
-    meta = meta || { status: r.data_status, updated: r.last_updated_at };
+    meta = meta || { status: r.data_status, updated: r.last_updated_at, total: r.total || 0 };
     pages = r.total_pages;
     for (const p of r.data) {
       const s = slim(p);
       const { units, ...fix } = fixes[s.id] || {};
-      all.push({ ...s, ...fix, fixUnits: units || null });
+      byId.set(s.id, { ...s, ...fix, fixUnits: units || null });
     }
   } while (++page <= pages);
+  const all = [...byId.values()];
 
   // List only projects still being sold, with a price and a handover date still ahead.
   // "hide": true in overrides.json drops a record, e.g. a second BlackDrive entry for the same project.
   const listed = all.filter((p) => !p.hide && p.price && p.ho && p.ho >= today && !["COMPLETED", "SOLD_OUT"].includes(p.stage));
 
-  let fetched = 0;
+  const problems = check(all, listed, meta.total, prev);
+  if (problems.length) {
+    if (!ACCEPT) throw new Error(`Nothing was changed, the site keeps the last good data: ${problems.join("; ")}`);
+    console.warn(`Accepted by hand: ${problems.join("; ")}`);
+  }
+
+  let fetched = 0, failsInARow = 0, kept = 0;
   for (const p of listed) {
     const file = new URL(`${safeId(p.id)}.json`, P);
     let old = null;
     try { old = JSON.parse(await readFile(file)); } catch {}
     // Corrected units win; cached BlackDrive units are reused only if they were not corrections.
-    let units = p.fixUnits || (old && old.upd === p.upd && !old.fixed ? old.units : null);
-    if (WITH_PLANS && !units && p.nplans && fetched < PLAN_LIMIT) {
+    let units = p.fixUnits || (old && (old.unitsUpd || old.upd) === p.upd && !old.fixed ? old.units : null);
+    if (WITH_PLANS && !units && p.nplans && fetched < PLAN_LIMIT && failsInARow < MAX_PLAN_FAILS) {
       try {
         const r = await get(`/projects/${encodeURIComponent(p.id)}/floor-plans`);
+        if (!r.data?.length) throw new Error("BlackDrive returned no floor plans");
         units = r.data.map((u) => ({
           layout: u.layout, beds: u.bedrooms, type: u.bedroom_type,
           sqft: num(u.area_sq_ft), price: num(u.price_aed), img: u.image_url,
         }));
+        failsInARow = 0;
       } catch (e) {
+        failsInARow++;
         console.warn(`Skipped floor plans for ${p.id}: ${e.message}`);
       }
       fetched++;
     }
+    // No fresh floor plans: keep the last good ones. unitsUpd records which BlackDrive version
+    // they came from, so the next run asks again.
+    let unitsUpd = null;
+    if (!units && p.nplans && old?.units && !old.fixed) {
+      units = old.units;
+      unitsUpd = old.unitsUpd || old.upd;
+      kept++;
+    }
     const { fixUnits, hide, ...rest } = p;
-    await writeFile(file, JSON.stringify({ ...rest, units: units || null, ...(fixUnits ? { fixed: true } : {}) }));
+    await writeFile(file, JSON.stringify({ ...rest, units: units || null, ...(unitsUpd ? { unitsUpd } : {}), ...(fixUnits ? { fixed: true } : {}) }));
   }
 
   const list = listed.map((p) => ({
@@ -149,10 +197,11 @@ async function main() {
     data_status: meta.status,
     source_updated: meta.updated,
     synced: new Date().toISOString(),
+    total: all.length,
     count: list.length,
     projects: list,
   }));
-  console.log(`Dubai projects: ${all.length}, listed: ${listed.length}, floor plans fetched: ${fetched}, requests used: ${requests}`);
+  console.log(`Dubai projects: ${all.length}, listed: ${listed.length}, floor plans requested: ${fetched}, older floor plans kept: ${kept}, requests used: ${requests}`);
 }
 
 main().catch((e) => { console.error(e.message); process.exit(1); });
